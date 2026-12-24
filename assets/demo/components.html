@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="Vermilion UI component gallery and overflow lab / 组件与文字边界质检台" />
+  <title>Vermilion UI · UI Lab</title>
+  <link rel="stylesheet" href="../kit/css/tokens.css" />
+  <link rel="stylesheet" href="../kit/css/base.css" />
+  <link rel="stylesheet" href="../kit/css/motion.css" />
+  <link rel="stylesheet" href="../kit/css/components.css" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+  <div class="demo-frame">
+    <header class="v-navbar v-navbar--solid">
+      <div class="v-navbar__bar">
+        <button class="v-navbar__back" type="button" aria-label="返回演示" onclick="location.href='index.html'">
+          <span class="v-navbar__chevron"></span>
+        </button>
+        <span class="v-navbar__title">UI 质检台 · UI Lab</span>
+      </div>
+    </header>
+
+    <main class="v-page lab">
+      <div class="v-aurora"></div>
+      <div class="v-container lab__body">
+        <section class="lab__head v-rise">
+          <div class="lab__headline">
+            <span class="lab__eyebrow">VERMILION UI · LAB</span>
+            <h1 class="lab__title">把边界推到极限</h1>
+            <p class="lab__sub">每个组件都放最长文案、最窄容器和异常状态。能过这一页，才允许进业务页。<br />Every component is tested with the longest copy, the narrowest container and abnormal states. Pass this page before shipping a feature page.</p>
+          </div>
+          <span class="v-seal v-seal--lg v-seal--gold" style="transform: rotate(6deg);" aria-hidden="true"><span class="v-seal__inner"><span class="v-seal__text">检</span></span></span>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 80ms;" aria-labelledby="lab-buttons">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-buttons">01 · 按钮变体 / Buttons</h2>
+            <span class="v-section__meta">6 variants</span>
+          </div>
+
+          <div class="lab__grid lab__grid--2">
+            <div class="lab__cell"><button class="v-button v-button--primary v-button--md v-button--block" type="button"><span class="v-button__label">主要 Primary</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--gold v-button--md v-button--block" type="button"><span class="v-button__label">鎏金 Gold</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--md v-button--block" type="button"><span class="v-button__label">玻璃 Glass</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--tonal v-button--md v-button--block" type="button"><span class="v-button__label">浅红 Tonal</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--ghost v-button--md v-button--block" type="button"><span class="v-button__label">描边 Ghost</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--danger v-button--md v-button--block" type="button"><span class="v-button__label">危险 Danger</span></button></div>
+          </div>
+
+          <div class="lab__grid lab__grid--3 lab__gap-top">
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--sm v-button--block" type="button"><span class="v-button__label">小号</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--md v-button--block" type="button"><span class="v-button__label">中号</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--lg v-button--block" type="button"><span class="v-button__label">大号</span></button></div>
+          </div>
+
+          <div class="lab__grid lab__grid--2 lab__gap-top">
+            <div class="lab__cell">
+              <button class="v-button v-button--primary v-button--md v-button--block v-button--loading" type="button" disabled>
+                <span class="v-button__spinner"></span><span class="v-button__label">正在处理</span>
+              </button>
+            </div>
+            <div class="lab__cell">
+              <button class="v-button v-button--primary v-button--md v-button--block" type="button" disabled><span class="v-button__label">不可用</span></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 140ms;" aria-labelledby="lab-text">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-text">02 · 文字极限 / Text stress</h2>
+            <span class="v-section__meta">140px container</span>
+          </div>
+
+          <div class="lab__narrow">
+            <button class="v-button v-button--primary v-button--md v-button--block lab__btn-gap" type="button"><span class="v-button__label">立即领取新人专享优惠券</span></button>
+            <button class="v-button v-button--secondary v-button--md v-button--block lab__btn-gap" type="button"><span class="v-button__label">Continue with account</span></button>
+            <button class="v-button v-button--gold v-button--md v-button--block lab__btn-gap" type="button"><span class="v-button__label">立即 Go · 下一步</span></button>
+            <button class="v-button v-button--primary v-button--md v-button--block v-button--wrap lab__btn-gap" type="button"><span class="v-button__label">立即领取新人专享优惠券</span></button>
+            <button class="v-button v-button--secondary v-button--md v-button--block v-button--wrap lab__btn-gap" type="button"><span class="v-button__label">Continue with your account to receive the welcome gift</span></button>
+            <span class="lab__narrow-label">↑ 单行省略 / 两行折行，均不得溢出胶囊。<br />Single-line ellipsis and two-line wrapping must stay inside the pill.</span>
+          </div>
+
+          <div class="lab__note">
+            <span class="lab__note-title">验收口径 / Acceptance rule</span>
+            <span class="lab__note-line">按钮只允许 min-height，不允许固定 height；label 必须 min-width:0；原生 button 的边框与 padding 必须清零；长文案优先换 wrap 类，而不是硬缩字号。</span>
+            <span class="lab__note-line">Use min-height, never a fixed height; the label needs min-width:0; reset native button padding and borders; prefer the wrap class over shrinking type.</span>
+          </div>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 200ms;" aria-labelledby="lab-cards">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-cards">03 · 选择与卡片 / Selection &amp; cards</h2>
+            <span class="v-section__meta">chips / cards</span>
+          </div>
+
+          <div class="chips" role="group" aria-label="筛选示例">
+            <div class="chips__inner">
+              <button class="v-chip v-chip--red v-chip--md v-chip--active" type="button" data-gallery-chip><span class="v-chip__label">全部 All</span></button>
+              <button class="v-chip v-chip--red v-chip--md" type="button" data-gallery-chip><span class="v-chip__label">咖啡 Coffee</span></button>
+              <button class="v-chip v-chip--red v-chip--md" type="button" data-gallery-chip><span class="v-chip__label">茶饮 Tea</span></button>
+              <button class="v-chip v-chip--red v-chip--md" type="button" data-gallery-chip><span class="v-chip__label">礼盒 Gift</span></button>
+            </div>
+          </div>
+
+          <div class="lab__cards">
+            <article class="v-card v-card--glass v-card--pad-md v-card--r-lg lab__card">
+              <div class="v-card__sheen" aria-hidden="true"></div>
+              <div class="v-card__inner">
+                <div class="v-card__head">
+                  <div class="v-card__titles"><h3 class="v-card__title">玻璃卡片 Glass</h3><span class="v-card__subtitle">适合信息层，不要连续叠三层 / For information layers, never three deep</span></div>
+                  <span class="v-card__badge">GLASS</span>
+                </div>
+                <p class="lab__card-text">玻璃只做信息容器；红色留给行动，金色留给奖励。一个屏幕最多一个主行动。</p>
+                <p class="lab__card-text">Glass is for information; red drives action, gold marks reward. One primary action per screen.</p>
+              </div>
+            </article>
+
+            <article class="v-card v-card--ink v-card--pad-md v-card--r-lg lab__card">
+              <div class="v-card__sheen" aria-hidden="true"></div>
+              <div class="v-card__inner">
+                <div class="v-card__head">
+                  <div class="v-card__titles"><h3 class="v-card__title">墨色卡片 Ink</h3><span class="v-card__subtitle">适合会员、夜间、结算摘要 / For membership, night and summaries</span></div>
+                  <span class="v-card__badge">INK</span>
+                </div>
+                <p class="lab__card-text lab__card-text--light">深色卡片用于制造节奏断点，不要整页铺满。</p>
+                <p class="lab__card-text lab__card-text--light">Use a dark card as a rhythm break, never as the whole page.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 260ms;" aria-labelledby="lab-form">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-form">04 · 表单与骨架 / Form &amp; skeleton</h2>
+            <span class="v-section__meta">states</span>
+          </div>
+
+          <div class="v-field" data-gallery-field>
+            <div class="v-field__head">
+              <label class="v-field__label" for="nickname">会员昵称 / Nickname</label>
+              <span class="v-field__count" data-field-count>0/24</span>
+            </div>
+            <div class="v-field__row">
+              <input class="v-field__input" id="nickname" type="text" maxlength="24" placeholder="最多 12 个字符 / Up to 12 characters" autocomplete="off" />
+            </div>
+            <span class="v-field__error" data-field-error hidden>最多 12 个字符，请精简一下 / Up to 12 characters</span>
+          </div>
+
+          <div class="lab__skeleton">
+            <div class="lab__skeleton-head">
+              <span class="lab__note-title">骨架屏 / Skeleton</span>
+              <button class="lab__link" type="button" data-toggle-skeleton aria-expanded="false">显示内容 / Show content</button>
+            </div>
+
+            <div class="v-skeleton" data-skeleton>
+              <div class="v-skeleton__avatar"></div>
+              <div class="v-skeleton__lines">
+                <div class="v-skeleton__row v-skeleton__row--0" style="--v-delay: 0ms;"></div>
+                <div class="v-skeleton__row v-skeleton__row--1" style="--v-delay: 90ms;"></div>
+                <div class="v-skeleton__row v-skeleton__row--2" style="--v-delay: 180ms;"></div>
+              </div>
+            </div>
+
+            <div class="lab__loaded" data-loaded hidden>
+              <span class="lab__loaded-avatar" aria-hidden="true"></span>
+              <span class="lab__loaded-body">
+                <span class="lab__loaded-title">内容已加载 / Content loaded</span>
+                <span class="lab__loaded-meta">骨架退场时不要跳动，保持同样的行高与间距。Keep the same height and spacing so nothing jumps.</span>
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 320ms;" aria-labelledby="lab-feedback">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-feedback">05 · 反馈与浮层 / Feedback &amp; sheet</h2>
+            <span class="v-section__meta">toast / sheet</span>
+          </div>
+
+          <div class="lab__grid lab__grid--3">
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--sm v-button--block" type="button" data-toast-type="success" data-toast-text="保存成功，已同步 / Saved"><span class="v-button__label">成功</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--sm v-button--block" type="button" data-toast-type="error" data-toast-text="网络开小差了，请重试 / Retry"><span class="v-button__label">错误</span></button></div>
+            <div class="lab__cell"><button class="v-button v-button--secondary v-button--sm v-button--block" type="button" data-toast-type="info" data-toast-text="这是一条轻提示 / A light notice"><span class="v-button__label">信息</span></button></div>
+          </div>
+
+          <div class="lab__gap-top">
+            <button class="v-button v-button--primary v-button--md v-button--block" type="button" data-open-sheet><span class="v-button__label">打开底部浮层 / Open sheet</span></button>
+          </div>
+        </section>
+
+        <section class="lab__section v-rise" style="animation-delay: 380ms;" aria-labelledby="lab-color">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="lab-color">06 · 色板 / Palette</h2>
+            <span class="v-section__meta">80 / 15 / 5</span>
+          </div>
+          <div class="lab__swatches">
+            <div class="lab__swatch lab__swatch--red"><span>朱砂 Vermilion</span><span class="lab__swatch-code">#E23A2E</span></div>
+            <div class="lab__swatch lab__swatch--gold"><span>鎏金 Gold</span><span class="lab__swatch-code">#F2B544</span></div>
+            <div class="lab__swatch lab__swatch--ink"><span>墨 Ink</span><span class="lab__swatch-code">#1C1512</span></div>
+            <div class="lab__swatch lab__swatch--paper"><span>宣纸 Paper</span><span class="lab__swatch-code">#F7F2EC</span></div>
+          </div>
+          <p class="lab__footnote">中性色约 80%，朱砂约 15%，鎏金不超过 5%。金色永远配深色文字。<br />Neutrals ~80%, vermilion ~15%, gold ≤5%. Gold always pairs with dark text.</p>
+        </section>
+
+        <div class="v-dock-space"></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="v-sheet" id="gallery-sheet" hidden>
+    <div class="v-sheet__mask" data-close-sheet></div>
+    <section class="v-sheet__panel v-sheet__panel--safe" role="dialog" aria-modal="true" aria-labelledby="gallery-sheet-title">
+      <div class="v-sheet__grabber" aria-hidden="true"></div>
+      <header class="v-sheet__head">
+        <div class="v-sheet__titles">
+          <h2 class="v-sheet__title" id="gallery-sheet-title">浮层验收 / Sheet review</h2>
+          <span class="v-sheet__subtitle">安全区 · 遮罩 · 关闭 · 滚动 / Safe area · mask · close · scroll</span>
+        </div>
+        <button class="v-sheet__close" type="button" data-close-sheet aria-label="关闭 / Close">
+          <span class="v-sheet__close-line v-sheet__close-line--a"></span>
+          <span class="v-sheet__close-line v-sheet__close-line--b"></span>
+        </button>
+      </header>
+      <div class="v-sheet__body">
+        <p class="lab__sheet-text">这一段故意留得比较长：浮层内容不应顶破屏幕，底部按钮必须落在安全区之上，关闭后滚动锁必须释放。若内容超过一屏，请在浮层内部使用自己的滚动容器。</p>
+        <p class="lab__sheet-text">This paragraph is deliberately long: the sheet must never break the viewport, the footer must sit above the safe area, and closing must release the scroll lock. For content taller than the screen, use an inner scroll container.</p>
+      </div>
+      <footer class="v-sheet__footer">
+        <button class="v-button v-button--primary v-button--lg v-button--block" type="button" data-confirm-sheet><span class="v-button__label">确认完成 / Done</span></button>
+      </footer>
+    </section>
+  </div>
+
+  <div class="v-feedback" id="gallery-feedback" role="status" aria-live="polite" aria-atomic="true">
+    <div class="v-feedback__pill">
+      <span class="v-feedback__icon v-feedback__icon--success" data-toast-icon><span class="v-feedback__check"></span></span>
+      <span class="v-feedback__text" data-toast-text></span>
+    </div>
+  </div>
+
+  <script src="../kit/js/ui.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

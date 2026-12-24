@@ -1,0 +1,23 @@
+{
+  "name": "vermilion-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual design-engineering skill for premium red-and-gold web and mobile interfaces. / 中英双语高定红金界面技能。",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "design-system",
+    "ui",
+    "css",
+    "glassmorphism",
+    "motion-design",
+    "accessibility",
+    "bilingual",
+    "agent-skill"
+  ]
+}

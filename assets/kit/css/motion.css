@@ -1,0 +1,135 @@
+/* ============================================================
+   Vermilion UI · Motion
+   Only transform + opacity. Short, weighted, interruptible.
+   Use animation-delay for stagger; never animate layout properties.
+   ============================================================ */
+
+@keyframes v-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes v-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes v-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes v-sheet-up {
+  0% { transform: translate3d(0, 100%, 0); }
+  72% { transform: translate3d(0, -1.2%, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes v-sheet-down {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, 100%, 0); }
+}
+
+@keyframes v-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes v-shimmer {
+  0% { transform: translate3d(-110%, 0, 0); }
+  55%, 100% { transform: translate3d(120%, 0, 0); }
+}
+
+@keyframes v-breathe {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.95; transform: scale(1.06); }
+}
+
+@keyframes v-sheen {
+  0% { transform: translate3d(-130%, 0, 0) rotate(16deg); }
+  55%, 100% { transform: translate3d(230%, 0, 0) rotate(16deg); }
+}
+
+@keyframes v-pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  70% { transform: scale(1.35); opacity: 0; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+.v-rise {
+  animation: v-rise var(--v-dur-hero, 640ms) var(--v-ease-out) both;
+  will-change: transform, opacity;
+}
+
+.v-rise--fast {
+  animation-duration: var(--v-dur-slow, 420ms);
+}
+
+.v-rise--slow {
+  animation-duration: 760ms;
+}
+
+.v-fade {
+  animation: v-fade var(--v-dur-base, 260ms) ease both;
+}
+
+.v-scale-in {
+  animation: v-scale-in var(--v-dur-base, 260ms) var(--v-ease-spring) both;
+}
+
+.v-breathe {
+  animation: v-breathe 4.8s ease-in-out infinite;
+}
+
+.v-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.v-sheen::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: 0;
+  width: 42%;
+  height: 180%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: v-sheen 2.4s var(--v-ease-out) 0.35s 1 both;
+}
+
+/* Replaying a scene: add this class for one frame, then remove it. */
+.v-replay .v-rise,
+.v-replay .v-fade,
+.v-replay .v-scale-in {
+  animation: none !important;
+}
+
+/* A content block that must remain visible even before JS runs. */
+.v-motion-safe {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v-rise,
+  .v-fade,
+  .v-scale-in,
+  .v-breathe,
+  .v-sheen::after {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

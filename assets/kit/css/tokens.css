@@ -1,0 +1,111 @@
+/* ============================================================
+   Vermilion UI · Design Tokens
+   朱砂鎏金 / warm porcelain + vermilion + gilded gold
+   Namespace: --v-*  (never override another design system's tokens)
+   All sizes are designed for a 375px mobile canvas.
+   ============================================================ */
+
+:root {
+  /* --- brand ------------------------------------------------ */
+  --v-red-900: #6E0E0C;
+  --v-red-800: #8C1512;
+  --v-red-700: #A31515;
+  --v-red-600: #C21F1A;
+  --v-red-500: #E23A2E;
+  --v-red-400: #F25745;
+  --v-red-300: #FF8B78;
+  --v-red-100: #FDE8E2;
+  --v-red-50: #FFF5F1;
+
+  --v-gold-700: #9A6410;
+  --v-gold-600: #C98517;
+  --v-gold-500: #E8A72C;
+  --v-gold-400: #F2B544;
+  --v-gold-300: #FFD37A;
+  --v-gold-100: #FFF1D6;
+
+  /* --- ink & surface --------------------------------------- */
+  --v-ink: #1C1512;
+  --v-ink-2: #5B4B44;
+  --v-ink-3: #8C7A71;
+  --v-ink-4: #B7A79E;
+  --v-bg: #F7F2EC;
+  --v-bg-deep: #F0E8DF;
+  --v-surface: #FFFFFF;
+  --v-surface-2: #FFFBF7;
+  --v-surface-3: #F3EAE2;
+  --v-line: rgba(59, 32, 24, 0.1);
+  --v-line-strong: rgba(59, 32, 24, 0.18);
+  --v-overlay: rgba(24, 10, 8, 0.46);
+
+  /* --- gradients ------------------------------------------- */
+  --v-red-grad: linear-gradient(135deg, #FF6A4D 0%, #E23A2E 46%, #B01A18 100%);
+  --v-red-grad-soft: linear-gradient(135deg, #FFF1EC 0%, #FDE0D8 100%);
+  --v-gold-grad: linear-gradient(135deg, #FFE7B0 0%, #F2B544 52%, #D9931F 100%);
+  --v-ink-grad: linear-gradient(150deg, #2A211E 0%, #14100F 100%);
+  --v-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0));
+
+  /* --- glass ----------------------------------------------- */
+  --v-glass: rgba(255, 255, 255, 0.72);
+  --v-glass-strong: rgba(255, 255, 255, 0.88);
+  --v-glass-border: rgba(255, 255, 255, 0.72);
+  --v-glass-dark: rgba(38, 22, 19, 0.62);
+  --v-blur: 18px;
+  --v-skeleton-base: rgba(89, 54, 40, 0.08);
+  --v-skeleton-shine: rgba(255, 255, 255, 0.62);
+
+  /* --- radius ---------------------------------------------- */
+  --v-r-xs: 6px;
+  --v-r-sm: 10px;
+  --v-r-md: 14px;
+  --v-r-lg: 18px;
+  --v-r-xl: 24px;
+  --v-r-2xl: 28px;
+  --v-r-pill: 499.5px;
+
+  /* --- spacing (2px base, 4px rhythm) -------------------- */
+  --v-s-1: 4px;
+  --v-s-2: 8px;
+  --v-s-3: 12px;
+  --v-s-4: 16px;
+  --v-s-5: 20px;
+  --v-s-6: 24px;
+  --v-s-7: 32px;
+  --v-s-8: 40px;
+  --v-gutter: 20px;
+
+  /* --- typography ------------------------------------------ */
+  --v-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+    "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  --v-font-display: "SF Pro Display", "DIN Alternate", "Helvetica Neue",
+    "PingFang SC", sans-serif;
+  --v-font-serif: "Songti SC", "Noto Serif CJK SC", "STSong", serif;
+
+  --v-text-display: 36px;
+  --v-text-h1: 24px;
+  --v-text-h2: 18px;
+  --v-text-h3: 16px;
+  --v-text-body: 15px;
+  --v-text-sm: 13px;
+  --v-text-caption: 12px;
+  --v-text-micro: 11px;
+
+  /* --- elevation (warm-tinted, never pure black) ----------- */
+  --v-shadow-card: 0 14px 40px rgba(92, 31, 20, 0.1),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset;
+  --v-shadow-float: 0 12px 32px rgba(60, 22, 14, 0.16);
+  --v-shadow-red: 0 10px 24px rgba(190, 38, 28, 0.28);
+  --v-shadow-gold: 0 10px 24px rgba(190, 130, 20, 0.22);
+  --v-shadow-hairline: 0 0.5px 0 rgba(59, 32, 24, 0.06);
+
+  /* --- motion ---------------------------------------------- */
+  --v-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --v-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --v-ease-spring: cubic-bezier(0.22, 1.2, 0.36, 1);
+  --v-dur-instant: 120ms;
+  --v-dur-fast: 180ms;
+  --v-dur-base: 260ms;
+  --v-dur-slow: 420ms;
+  --v-dur-hero: 640ms;
+}
+

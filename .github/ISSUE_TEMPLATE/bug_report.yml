@@ -1,0 +1,56 @@
+name: "Bug report · 问题报告"
+description: "Report a layout, motion, accessibility or demo defect. / 报告布局、动效、无障碍或演示缺陷。"
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Vermilion UI. Please include a screenshot and the exact browser/viewport.  
+        感谢你帮助改进 Vermilion UI。请附上截图，并说明浏览器与视口尺寸。
+  - type: input
+    id: page
+    attributes:
+      label: "Affected page / 受影响页面"
+      placeholder: "assets/demo/index.html"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: "Browser and version / 浏览器与版本"
+      placeholder: "Chrome 131 on Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: viewport
+    attributes:
+      label: "Viewport / 视口"
+      placeholder: "390x844, 320px, 200% zoom"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / 复现步骤"
+      placeholder: "1. Open ...\n2. Click ...\n3. Resize to ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior / 期望行为"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior / 实际行为"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Screenshots or notes / 截图或补充"
+      description: "Drag images here. Do not include private information. / 可拖入截图，请勿包含隐私信息。"

@@ -1,0 +1,201 @@
+/* ============================================================
+   Vermilion UI · Base
+   Everything is scoped to .v-page or .v-* classes.
+   No global element resets, so it cannot fight an existing project.
+   ============================================================ */
+
+.v-page {
+  position: relative;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: var(--v-bg, #F7F2EC);
+  color: var(--v-ink, #1C1512);
+  font-family: var(--v-font);
+  font-size: var(--v-text-body, 15px);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.v-page,
+.v-page * {
+  box-sizing: border-box;
+}
+
+/* Page-level atmosphere: two soft light sources, never a rainbow. */
+.v-aurora {
+  position: fixed;
+  top: -110px;
+  left: -90px;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 40% 38%, rgba(255, 106, 77, 0.16) 0%, rgba(255, 106, 77, 0.05) 42%, transparent 68%),
+    radial-gradient(circle at 72% 62%, rgba(242, 181, 68, 0.14) 0%, rgba(242, 181, 68, 0.04) 40%, transparent 66%);
+  filter: blur(2px);
+}
+
+.v-aurora--right {
+  left: auto;
+  right: -130px;
+  top: 260px;
+  width: 310px;
+  height: 310px;
+  opacity: 0.7;
+}
+
+.v-container {
+  position: relative;
+  z-index: 1;
+  padding-left: var(--v-gutter, 20px);
+  padding-right: var(--v-gutter, 20px);
+}
+
+.v-section {
+  margin-top: 28px;
+}
+
+.v-section__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.v-section__title {
+  display: block;
+  font-size: var(--v-text-h2, 18px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.25px;
+  color: var(--v-ink);
+}
+
+.v-section__meta {
+  font-size: var(--v-text-caption, 12px);
+  color: var(--v-ink-3);
+  line-height: 1.4;
+}
+
+/* Layout helpers */
+.v-row {
+  display: flex;
+  align-items: center;
+}
+
+.v-row--top {
+  align-items: flex-start;
+}
+
+.v-between {
+  justify-content: space-between;
+}
+
+.v-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.v-shrink-0 {
+  flex-shrink: 0;
+}
+
+.v-hairline {
+  height: 0.5px;
+  background: linear-gradient(90deg, transparent, var(--v-line-strong, rgba(59, 32, 24, 0.18)), transparent);
+}
+
+.v-glass {
+  background: var(--v-glass);
+  border: 0.5px solid var(--v-glass-border);
+  box-shadow: var(--v-shadow-card);
+  -webkit-backdrop-filter: blur(var(--v-blur, 18px)) saturate(160%);
+  backdrop-filter: blur(var(--v-blur, 18px)) saturate(160%);
+}
+
+.v-pressable {
+  transition: transform var(--v-dur-fast) var(--v-ease-out),
+    opacity var(--v-dur-fast) var(--v-ease-out);
+}
+
+.v-pressed {
+  transform: scale(0.975);
+  opacity: 0.94;
+}
+
+/* Typography helpers */
+.v-display {
+  font-family: var(--v-font-display);
+  font-size: var(--v-text-display, 36px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.v-title {
+  font-size: var(--v-text-h1, 24px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.1px;
+}
+
+.v-label {
+  font-size: var(--v-text-sm, 13px);
+  font-weight: 600;
+  color: var(--v-ink-2);
+}
+
+.v-caption {
+  font-size: var(--v-text-caption, 12px);
+  line-height: 1.45;
+  color: var(--v-ink-3);
+}
+
+.v-micro {
+  font-size: var(--v-text-micro, 11px);
+  line-height: 1.4;
+  color: var(--v-ink-3);
+}
+
+.v-amount {
+  font-family: var(--v-font-display);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.25px;
+}
+
+.v-accent {
+  color: var(--v-red-600, #C21F1A);
+}
+
+.v-gold {
+  color: var(--v-gold-600, #C98517);
+}
+
+/* Fixed bottom action area */
+.v-safe-bottom {
+  padding-bottom: 12px;
+  padding-bottom: calc(12px + constant(safe-area-inset-bottom));
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+
+.v-dock-space {
+  height: 88px;
+  height: calc(88px + constant(safe-area-inset-bottom));
+  height: calc(88px + env(safe-area-inset-bottom));
+}
+
+/* Accessibility: motion is a garnish, never a requirement. */
+@media (prefers-reduced-motion: reduce) {
+  .v-page *,
+  .v-pressable {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,320 @@
+.lab__body {
+  padding-top: 12px;
+}
+
+.lab__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 4px 0 20px;
+}
+
+.lab__headline {
+  flex: 1;
+  min-width: 0;
+  padding-right: 12px;
+}
+
+.lab__eyebrow {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 1.2px;
+  color: var(--v-red-600);
+}
+
+.lab__title {
+  display: block;
+  margin-top: 6px;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--v-ink);
+}
+
+.lab__sub {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--v-ink-2);
+}
+
+.lab__section {
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: var(--v-r-lg);
+  background: var(--v-surface-2);
+  border: 0.5px solid var(--v-line);
+}
+
+.lab__grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.lab__grid--2 .lab__cell {
+  width: calc(50% - 4px);
+  margin-bottom: 8px;
+}
+
+.lab__grid--2 .lab__cell:nth-child(2n) {
+  margin-left: 8px;
+}
+
+.lab__grid--3 .lab__cell {
+  width: calc(33.333% - 5.5px);
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.lab__grid--3 .lab__cell:nth-child(3n) {
+  margin-right: 0;
+}
+
+.lab__gap-top {
+  margin-top: 8px;
+}
+
+.lab__narrow {
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+}
+
+.lab__btn-gap {
+  margin-bottom: 8px;
+}
+
+.lab__narrow-label {
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--v-ink-3);
+}
+
+.lab__note {
+  margin-top: 12px;
+  padding: 11px;
+  border-radius: var(--v-r-md);
+  background: var(--v-red-50);
+  border: 0.5px solid rgba(226, 58, 46, 0.12);
+}
+
+.lab__note-title {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--v-red-700);
+}
+
+.lab__note-line {
+  display: block;
+  margin-top: 3px;
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: var(--v-ink-2);
+}
+
+.chips {
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.chips__inner {
+  display: inline-flex;
+  align-items: center;
+}
+
+.chips__item {
+  margin-right: 6px;
+}
+
+.lab__cards {
+  display: flex;
+  flex-direction: column;
+}
+
+.lab__card {
+  margin-bottom: 8px;
+}
+
+.lab__card-text {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: var(--v-ink-2);
+}
+
+.lab__card-text--light {
+  color: rgba(255, 246, 240, 0.66);
+}
+
+.lab__skeleton {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: var(--v-r-md);
+  background: var(--v-surface);
+  border: 0.5px solid var(--v-line);
+}
+
+.lab__skeleton-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+
+.lab__link {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--v-red-600);
+}
+
+.lab__loaded {
+  display: flex;
+  align-items: center;
+}
+
+.lab__loaded-avatar {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: var(--v-red-grad);
+}
+
+.lab__loaded-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.lab__loaded-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--v-ink);
+}
+
+.lab__loaded-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--v-ink-3);
+}
+
+.lab__status {
+  display: block;
+  margin-top: 10px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: var(--v-ink-3);
+}
+
+.lab__swatches {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.lab__swatch {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: calc(50% - 4px);
+  height: 65px;
+  margin-bottom: 8px;
+  padding: 9px;
+  box-sizing: border-box;
+  border-radius: var(--v-r-md);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.lab__swatch:nth-child(2n) {
+  margin-left: 8px;
+}
+
+.lab__swatch--red {
+  color: #FFFFFF;
+  background: var(--v-red-grad);
+}
+
+.lab__swatch--gold {
+  color: #3A2300;
+  background: var(--v-gold-grad);
+}
+
+.lab__swatch--ink {
+  color: #FFF6F0;
+  background: var(--v-ink-grad);
+}
+
+.lab__swatch--paper {
+  color: var(--v-ink);
+  background: var(--v-bg);
+  border: 0.5px solid var(--v-line);
+}
+
+.lab__swatch-code {
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 500;
+  opacity: 0.7;
+  letter-spacing: 0.25px;
+}
+
+.lab__footnote {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--v-ink-3);
+}
+
+.lab__sheet-text {
+  display: block;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--v-ink-2);
+}
+
+/* ============================================================
+   Web gallery harness (not part of the reusable kit)
+   ============================================================ */
+html, body { margin: 0; padding: 0; background: #E7DDD3; }
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif; }
+.demo-frame {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--v-bg);
+  box-shadow: 0 0 80px rgba(70, 28, 18, 0.12);
+}
+.demo-frame .v-page { min-height: 100vh; }
+.demo-frame .v-aurora { position: absolute; }
+[hidden] { display: none !important; }
+button.v-chip, button.lab__link, button.v-sheet__close, button.v-navbar__back {
+  font-family: inherit;
+  cursor: pointer;
+  appearance: none;
+}
+button.lab__link { border: 0; background: transparent; padding: 0; }
+button.v-sheet__close { border: 0; padding: 0; }
+button.v-navbar__back { border: 0; background: transparent; }
+.v-button { cursor: pointer; }
+.v-button:disabled { cursor: not-allowed; }
+.v-button:focus-visible, .v-chip:focus-visible, .lab__link:focus-visible,
+.v-sheet__close:focus-visible, .v-navbar__back:focus-visible, input:focus-visible {
+  outline: 2px solid var(--v-red-500, #E23A2E);
+  outline-offset: 2px;
+}
+.lab__loaded-avatar { display: block; }

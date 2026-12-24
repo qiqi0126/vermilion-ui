@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="Vermilion UI · premium red-and-gold membership page demo" />
+  <title>Vermilion UI · Seal Club</title>
+  <link rel="stylesheet" href="../kit/css/tokens.css" />
+  <link rel="stylesheet" href="../kit/css/base.css" />
+  <link rel="stylesheet" href="../kit/css/motion.css" />
+  <link rel="stylesheet" href="../kit/css/components.css" />
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <div class="demo-frame">
+    <header class="v-navbar v-navbar--transparent v-navbar--ink">
+      <div class="v-navbar__bar">
+        <span class="v-navbar__title">Seal Club</span>
+      </div>
+    </header>
+
+    <main class="v-page showcase" id="page">
+      <div class="v-aurora"></div>
+      <div class="v-aurora v-aurora--right"></div>
+
+      <div class="v-container showcase__body">
+        <section class="hello v-rise" style="animation-delay: 20ms;">
+          <span class="hello__eyebrow">SEAL CLUB · Seal Club</span>
+          <div class="hello__row">
+            <h1 class="hello__title">Good evening, Ms. Lin</h1>
+            <span class="v-seal v-seal--sm v-seal--red" style="transform: rotate(-6deg);" aria-hidden="true">
+              <span class="v-seal__inner"><span class="v-seal__text">S</span></span>
+            </span>
+          </div>
+          <p class="hello__sub">You deserve a good cup of coffee today.</p>
+        </section>
+
+        <section class="hero v-rise" style="animation-delay: 100ms;" aria-labelledby="hero-title">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <div class="hero__art" aria-hidden="true"></div>
+
+          <div class="hero__top">
+            <div class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span><span>Today only · Members</span></div>
+            <span class="hero__badge">30% off</span>
+          </div>
+
+          <h2 class="hero__title" id="hero-title">Gilded Latte</h2>
+          <p class="hero__sub">Dark roast · Caramel gold · Oat milk</p>
+
+          <div class="hero__bottom">
+            <div class="hero__price">
+              <span class="hero__currency">¥</span>
+              <span class="hero__amount">28</span>
+              <span class="hero__unit">/ cup</span>
+            </div>
+            <button class="v-button v-button--gold v-button--md" type="button" data-open-sheet>
+              <span class="v-button__label">Redeem now</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="stats v-glass v-rise" style="animation-delay: 180ms;" aria-label="Membership stats">
+          <div class="stat"><span class="stat__value" data-stat="redeemed">12</span><span class="stat__label">Cups this month</span></div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat"><span class="stat__value">¥<span data-stat="saved">86</span></span><span class="stat__label">Total saved</span></div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat"><span class="stat__value">7<span class="stat__unit">days</span></span><span class="stat__label">Day streak</span></div>
+        </section>
+
+        <section class="v-section v-rise" style="animation-delay: 260ms;" aria-labelledby="picks-title">
+          <div class="v-section__head">
+            <div class="v-grow">
+              <h2 class="v-section__title" id="picks-title">Picked for you</h2>
+              <span class="section__hint">Based on your taste</span>
+            </div>
+            <button class="section__action" type="button" data-replay>↻ Replay motion</button>
+          </div>
+
+          <div class="chips" role="tablist" aria-label="Recommendation filters">
+            <div class="chips__inner">
+              <button class="v-chip v-chip--red v-chip--md v-chip--active" type="button" role="tab" aria-selected="true" data-chip="all"><span class="v-chip__label">For you</span></button>
+              <button class="v-chip v-chip--red v-chip--md" type="button" role="tab" aria-selected="false" data-chip="new"><span class="v-chip__label">New today</span></button>
+              <button class="v-chip v-chip--red v-chip--md" type="button" role="tab" aria-selected="false" data-chip="member"><span class="v-chip__label">Members only</span></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="picks v-rise" style="animation-delay: 320ms;" aria-label="Featured products">
+          <div class="pick pick--main">
+            <article class="v-card v-card--glass v-card--pad-md v-card--r-lg">
+              <div class="v-card__sheen" aria-hidden="true"></div>
+              <div class="v-card__inner">
+                <div class="pick__art pick__art--gold" aria-hidden="true">
+                  <div class="pick__ring"></div>
+                  <div class="pick__dot"></div>
+                </div>
+                <span class="pick__kicker">NEW · Winter edition</span>
+                <h3 class="pick__title">Oat Gilded Latte</h3>
+                <span class="pick__meta">Nutty · Low sugar · Hot</span>
+                <div class="pick__foot">
+                  <div class="pick__price"><span class="pick__currency">¥</span>28</div>
+                  <button class="v-button v-button--tonal v-button--sm" type="button" data-open-sheet><span class="v-button__label">Redeem</span></button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="pick pick--side">
+            <article class="v-card v-card--ink v-card--pad-md v-card--r-lg">
+              <div class="v-card__sheen" aria-hidden="true"></div>
+              <div class="v-card__inner">
+                <div class="pick__art pick__art--seal" aria-hidden="true">
+                  <span class="v-seal v-seal--lg v-seal--gold" style="transform: rotate(-8deg);"><span class="v-seal__inner"><span class="v-seal__text">C</span></span></span>
+                </div>
+                <span class="pick__kicker pick__kicker--light">MEMBER ONLY</span>
+                <h3 class="pick__title pick__title--light">Vermilion Cold Brew</h3>
+                <span class="pick__meta pick__meta--light">12h cold brew · Today only</span>
+                <div class="pick__foot">
+                  <span class="pick__price pick__price--light">¥22</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="v-section v-rise" style="animation-delay: 380ms;" aria-labelledby="benefits-title">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="benefits-title">Member rewards</h2>
+            <span class="v-section__meta" data-benefit-count>2 available</span>
+          </div>
+
+          <div class="benefits">
+            <div class="benefit__wrap" data-benefit="b1" role="button" tabindex="0" aria-label="Claim ¥10 off your first cup">
+              <article class="v-card v-card--solid v-card--pad-sm v-card--r-lg v-card--pressable">
+                <div class="v-card__sheen" aria-hidden="true"></div>
+                <div class="v-card__inner">
+                  <div class="benefit">
+                    <div class="benefit__icon benefit__icon--red" aria-hidden="true"><span>C</span></div>
+                    <div class="benefit__body">
+                      <span class="benefit__title">¥10 off your first cup</span>
+                      <span class="benefit__meta">Valid 7 days · In store</span>
+                    </div>
+                    <div class="benefit__tag benefit__tag--red" data-benefit-tag>Claim</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="benefit__wrap" data-benefit="b2" role="button" tabindex="0" aria-label="View Double points Wednesday">
+              <article class="v-card v-card--solid v-card--pad-sm v-card--r-lg v-card--pressable">
+                <div class="v-card__sheen" aria-hidden="true"></div>
+                <div class="v-card__inner">
+                  <div class="benefit">
+                    <div class="benefit__icon benefit__icon--gold" aria-hidden="true"><span>2×</span></div>
+                    <div class="benefit__body">
+                      <span class="benefit__title">Double points Wednesday</span>
+                      <span class="benefit__meta">This Wednesday · Automatic</span>
+                    </div>
+                    <div class="benefit__tag benefit__tag--gold" data-benefit-tag>Active</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="v-section v-rise" style="animation-delay: 440ms;" aria-labelledby="editorial-title">
+          <div class="v-section__head">
+            <h2 class="v-section__title" id="editorial-title">This week's edit</h2>
+            <span class="v-section__meta">Vermilion Coffee Journal</span>
+          </div>
+          <blockquote class="editorial">
+            <div class="editorial__line" aria-hidden="true"></div>
+            <p class="editorial__quote">“Turn an everyday cup into today’s small ritual.”</p>
+            <footer class="editorial__by">— Vermilion Coffee Journal · VOL. 07</footer>
+          </blockquote>
+        </section>
+
+        <div class="v-dock-space"></div>
+      </div>
+
+      <nav class="dock" aria-label="Bottom navigation">
+        <div class="dock__pill">
+          <button class="dock__item dock__item--active" type="button" aria-current="page">
+            <span class="dock__icon dock__icon--home" aria-hidden="true"></span><span class="dock__label">Home</span>
+          </button>
+          <button class="dock__item" type="button" data-dock="Menu">
+            <span class="dock__icon dock__icon--menu" aria-hidden="true"></span><span class="dock__label">Menu</span>
+          </button>
+          <button class="dock__item" type="button" data-dock="Profile">
+            <span class="dock__icon dock__icon--mine" aria-hidden="true"></span><span class="dock__label">Profile</span>
+          </button>
+        </div>
+      </nav>
+    </main>
+  </div>
+
+  <div class="v-sheet" id="sheet" hidden>
+    <div class="v-sheet__mask" data-close-sheet></div>
+    <section class="v-sheet__panel v-sheet__panel--safe" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="v-sheet__grabber" aria-hidden="true"></div>
+      <header class="v-sheet__head">
+        <div class="v-sheet__titles">
+          <h2 class="v-sheet__title" id="sheet-title">Confirm redemption</h2>
+          <span class="v-sheet__subtitle">Seal Club · Today only</span>
+        </div>
+        <button class="v-sheet__close" type="button" data-close-sheet aria-label="Close">
+          <span class="v-sheet__close-line v-sheet__close-line--a"></span>
+          <span class="v-sheet__close-line v-sheet__close-line--b"></span>
+        </button>
+      </header>
+
+      <div class="v-sheet__body">
+        <div class="order">
+          <div class="order__art" aria-hidden="true"><div class="order__ring"></div></div>
+          <div class="order__info">
+            <span class="order__name">Oat Gilded Latte</span>
+            <span class="order__meta">Large · Light ice · Oat milk</span>
+          </div>
+          <span class="order__price">¥28</span>
+        </div>
+
+        <div class="qty">
+          <span class="qty__label">Quantity</span>
+          <div class="qty__control">
+            <button class="qty__btn qty__btn--disabled" type="button" data-delta="-1" data-qty-minus aria-label="Decrease quantity">−</button>
+            <span class="qty__value" data-qty aria-live="polite">1</span>
+            <button class="qty__btn" type="button" data-delta="1" aria-label="Increase quantity">＋</button>
+          </div>
+        </div>
+
+        <p class="order__note">Valid for 7 days after redemption. Find it in My Wallet. Uses 1 coffee voucher; 3 left.</p>
+      </div>
+
+      <footer class="v-sheet__footer">
+        <button class="v-button v-button--primary v-button--lg v-button--block" type="button" id="confirm-button">
+          <span class="v-button__spinner" data-spinner hidden></span>
+          <span class="v-button__label" data-confirm-label>Confirm redemption · ¥28</span>
+        </button>
+        <span class="sheet-footer__hint">One coffee voucher is deducted on confirmation.</span>
+      </footer>
+    </section>
+  </div>
+
+  <div class="v-feedback" id="feedback" role="status" aria-live="polite" aria-atomic="true">
+    <div class="v-feedback__pill">
+      <span class="v-feedback__icon v-feedback__icon--success" data-toast-icon>
+        <span class="v-feedback__check"></span>
+      </span>
+      <span class="v-feedback__text" data-toast-text></span>
+    </div>
+  </div>
+
+  <script src="../kit/js/ui.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

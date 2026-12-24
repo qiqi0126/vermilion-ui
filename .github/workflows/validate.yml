@@ -1,0 +1,27 @@
+name: Validate / 校验
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Repository validator / 仓库校验
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout / 检出
+        uses: actions/checkout@v4
+
+      - name: Set up Node / 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run zero-dependency validator / 运行零依赖校验
+        run: node scripts/validate.mjs
