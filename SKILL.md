@@ -269,7 +269,7 @@ Ask these twelve questions before shipping. Any "no" means revise first.
 - Toast-only feedback with no loading lock: double submission.
 - One-second entrance animations on every element: users wait for decoration.
 - Normal state only, no empty/error/loading: product quality collapses in production.
-- Full `setData`/state updates or direct mutation: jank and stale views.
+- Full-state updates on every tick or direct mutation: jank and stale views.
 - Custom headers that ignore safe areas or the notch.
 - Sheets without focus return, scroll lock or timer cleanup.
 - Copying a proprietary operating-system icon set or layout: legal risk and derivative, not distinctive.

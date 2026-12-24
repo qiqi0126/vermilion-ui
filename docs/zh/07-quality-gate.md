@@ -118,7 +118,7 @@ node scripts/validate.mjs
 
 - [ ] 无 `console.log` / 测试 baseURL / 假数据
 - [ ] 定时器在关闭/卸载/路由切换时清理
-- [ ] 无未使用的 `setData`/状态写入
+- [ ] 无未使用的状态写入
 - [ ] 没有把预览文件或 `node_modules` 打进产物
 - [ ] 组件路径、样式引入顺序正确
 - [ ] 没有直接操作隐藏节点
