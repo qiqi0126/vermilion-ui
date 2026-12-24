@@ -4,6 +4,8 @@
 
 Chinese: [README.zh-CN.md](README.zh-CN.md)
 
+**Live demo**: <https://qiqi0126.github.io/vermilion-ui/>
+
 ![Vermilion UI membership demo](assets/demo/showcase.png)
 
 Vermilion UI is more than a component pack. It is a repeatable production line for visual quality: **choose an art direction → set tokens → assemble tested components → add purposeful motion → pass the quality gate**. The skill teaches an agent how to make those decisions, and the kit gives it implementation-ready CSS, markup patterns and interaction helpers.
@@ -179,6 +181,8 @@ The demo has been exercised with a headless browser at a 390×844 mobile viewpor
 ├─ README.md                # bilingual landing page
 ├─ README.zh-CN.md          # full Chinese README
 ├─ README.en.md             # full English README
+├─ index.html               # static landing page
+├─ .nojekyll                # static hosting: no template processing
 ├─ assets/
 │  ├─ kit/                  # CSS tokens, base, motion, components, helper JS
 │  └─ demo/                 # Chinese/English showcase, gallery, screenshots

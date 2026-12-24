@@ -4,6 +4,8 @@
 
 English: [README.en.md](README.en.md)
 
+**在线预览**：<https://qiqi0126.github.io/vermilion-ui/>
+
 ![Vermilion UI 会员页演示](assets/demo/showcase.png)
 
 Vermilion UI 不只是一组组件。它是一条可重复的视觉生产线：**先定审美方向 → 再落设计变量 → 用经过边界测试的组件组装 → 用有因果的动效制造记忆点 → 最后过质检门禁**。技能告诉代理「为什么这样设计」，套件给出「怎样稳定实现」。
@@ -179,6 +181,8 @@ node scripts/validate.mjs
 ├─ README.md                # 双语落地页
 ├─ README.zh-CN.md          # 完整中文说明
 ├─ README.en.md             # 完整英文说明
+├─ index.html               # 静态导航页
+├─ .nojekyll                # 静态托管：不做模板处理
 ├─ assets/
 │  ├─ kit/                  # CSS tokens、基础、动效、组件、辅助 JS
 │  └─ demo/                 # 中英文演示、组件画廊、截图

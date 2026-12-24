@@ -5,6 +5,8 @@
 
 [中文完整说明](README.zh-CN.md) · [Full English guide](README.en.md) · [技能入口 / Skill entry](SKILL.md)
 
+**在线预览 / Live demo**：<https://qiqi0126.github.io/vermilion-ui/>
+
 ![Vermilion UI 会员页演示 / membership demo](assets/demo/showcase.png)
 
 ---

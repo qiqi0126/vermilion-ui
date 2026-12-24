@@ -158,7 +158,7 @@ function checkPlaceholders(file) {
 
 function main() {
   const required = [
-    'README.md', 'README.zh-CN.md', 'README.en.md', 'SKILL.md', 'LICENSE',
+    'README.md', 'README.zh-CN.md', 'README.en.md', 'SKILL.md', 'LICENSE', 'index.html', '.nojekyll',
     'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md', 'SECURITY.md', 'CHANGELOG.md',
     'assets/kit/css/tokens.css', 'assets/kit/css/base.css', 'assets/kit/css/motion.css',
     'assets/kit/css/components.css', 'assets/kit/js/ui.js',
