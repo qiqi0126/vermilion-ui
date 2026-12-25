@@ -601,3 +601,11 @@ Released under the [MIT License](LICENSE) (the `LICENSE` file includes a Chinese
 ### Disclaimer
 
 This project provides CSS styles, a small vanilla-JavaScript helper, design guides and sample pages, all provided “as is” without warranties of any kind. Users are responsible for confirming that the kit, palette, fonts, images, copy and page implementation meet their project's browser-compatibility, accessibility, brand-licensing, privacy and legal requirements, and for the visual, accessibility and business outcomes after launch. The authors accept no liability for interface defects, accessibility complaints, data loss, third-party rights disputes or any other loss arising from use of this project.
+
+---
+
+## 更多项目 · More Projects
+
+**qiqi0126** 持续发布 DeepSeek Harness 插件、Windows 桌面自动化、Agent 技能与独立游戏。浏览全部项目与中英双语介绍：[github.com/qiqi0126](https://github.com/qiqi0126)
+
+**qiqi0126** keeps shipping DeepSeek Harness plugins, Windows desktop automation, agent skills and indie games. Browse every project with bilingual docs at [github.com/qiqi0126](https://github.com/qiqi0126).
