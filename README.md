@@ -1,7 +1,7 @@
 # 朱砂鎏金高定界面工坊 · Vermilion UI
 
 <p align="center">
-  <img src="assets/icon.png" alt="Vermilion UI icon" width="180" height="180">
+  <img src="https://cdn.jsdelivr.net/gh/qiqi0126/vermilion-ui@main/assets/icon.png" alt="Vermilion UI icon" width="180" height="180">
 </p>
 
 <p align="center">
